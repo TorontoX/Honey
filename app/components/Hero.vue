@@ -161,7 +161,7 @@ h1 {
   .honey-img {
     width: 220px;
     margin-top: -80px;
-    margin-bottom: -10px;
+    margin-bottom: 0;
   }
 
   .hero-content {
