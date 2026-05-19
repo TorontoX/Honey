@@ -59,10 +59,12 @@ const navLinks = ['Home', 'Product', 'About', 'Contact']
   line-height: 0;
   z-index: 1;
   position: relative;
+  overflow: hidden;
 }
 
 .navbar-svg {
   width: 100%;
+  min-width: 768px;
   height: 160px;
   display: block;
 }
